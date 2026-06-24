@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爱游戏 · 知识库入口</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f9fafc;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            color: #1e2a3a;
+            line-height: 1.7;
+            padding: 2rem 1rem;
+        }
+
+        .page {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+
+        /* 标题层级 —— 极简留白，清晰节奏 */
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.4rem;
+            color: #101820;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            font-weight: 500;
+            margin: 2.4rem 0 0.8rem 0;
+            padding-bottom: 0.3rem;
+            border-bottom: 2px solid #e6ecf3;
+            color: #1e2a3a;
+        }
+
+        h3 {
+            font-size: 1.15rem;
+            font-weight: 500;
+            margin: 1.8rem 0 0.5rem 0;
+            color: #2c3e50;
+        }
+
+        p {
+            margin: 0.9rem 0;
+            font-size: 1rem;
+            color: #2c3e50;
+        }
+
+        .subhead {
+            font-size: 1.05rem;
+            color: #5e6f88;
+            margin-bottom: 0.6rem;
+            line-height: 1.6;
+        }
+
+        a {
+            color: #1b6b9e;
+            text-decoration: none;
+            border-bottom: 1px solid rgba(27, 107, 158, 0.25);
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        a:hover {
+            color: #0b4a72;
+            border-bottom-color: #0b4a72;
+        }
+
+        .hero-note {
+            margin: 2rem 0 1.5rem 0;
+            padding: 1.2rem 1.6rem;
+            background: #ffffff;
+            border-left: 4px solid #b7c9da;
+            border-radius: 0 12px 12px 0;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.2rem;
+            margin: 1.2rem 0 1.8rem 0;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 1.2rem 1.2rem 1rem 1.2rem;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+            border: 1px solid #eef2f6;
+            transition: box-shadow 0.2s;
+        }
+
+        .card:hover {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .card h4 {
+            font-weight: 500;
+            font-size: 1.05rem;
+            margin-bottom: 0.2rem;
+            color: #1e2a3a;
+        }
+
+        .card p {
+            font-size: 0.92rem;
+            color: #3f5569;
+            margin: 0.2rem 0 0 0;
+        }
+
+        .tip-box {
+            background: #eef3f9;
+            border-radius: 14px;
+            padding: 1.2rem 1.6rem;
+            margin: 1.5rem 0;
+            border: 1px solid #dce6f0;
+        }
+
+        .tip-box p {
+            margin: 0.3rem 0;
+        }
+
+        .faq-item {
+            margin: 1rem 0 1.2rem 0;
+            border-left: 2px solid #d0d9e4;
+            padding-left: 1rem;
+        }
+
+        .faq-item strong {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 0.2rem;
+            color: #1f3a57;
+        }
+
+        .faq-item p {
+            margin: 0.1rem 0 0 0;
+            font-size: 0.95rem;
+        }
+
+        .footer-note {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e6ecf3;
+            font-size: 0.9rem;
+            color: #6c7e97;
+        }
+
+        .footer-note a {
+            color: #4b6f8c;
+        }
+
+        @media (max-width: 520px) {
+            .page { padding: 1rem 0; }
+            h1 { font-size: 1.8rem; }
+            h2 { font-size: 1.2rem; margin-top: 2rem; }
+            .card-grid { grid-template-columns: 1fr; gap: 0.9rem; }
+            .hero-note { padding: 1rem 1.2rem; }
+            .tip-box { padding: 1rem 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <h1>爱游戏 · 知识库</h1>
+    <p class="subhead">再次回访 · 收藏 · 持续关注</p>
+
+    <!-- hero 说明区 -->
+    <div class="hero-note">
+        <p><strong>爱游戏</strong> 是一个以中文用户为核心的综合性游戏资讯与资源平台。无论你是寻找游戏攻略、版本动态，还是希望回顾经典作品，这里都提供了持续更新的信息聚合。本页作为精简的知识库入口，帮助你在再次访问时快速定位方向。</p>
+    </div>
+
+    <h2>一、再次访问 · 从何处继续</h2>
+    <p>如果你曾在 <a href="https://tv-zh-igame.com">爱游戏</a> 浏览过内容，再次回来时可能会希望直接进入之前关注的板块。平台按“游戏库”、“专题推荐”、“社区讨论”和“工具下载”四个主要方向组织信息，你可以根据上次的印象直接切入对应区域。</p>
+
+    <div class="card-grid">
+        <div class="card">
+            <h4>📚 游戏库</h4>
+            <p>收录各平台游戏资料、版本说明与基础指南，适合资料查阅。</p>
+        </div>
+        <div class="card">
+            <h4>📌 专题推荐</h4>
+            <p>按题材、活动或新作策划的专题页，方便集中探索。</p>
+        </div>
+        <div class="card">
+            <h4>💬 社区讨论</h4>
+            <p>玩家交流区与问答精选，可回溯过往话题动态。</p>
+        </div>
+        <div class="card">
+            <h4>⬇️ 工具下载</h4>
+            <p>补丁、模拟器、资源包等实用文件的稳定入口。</p>
+        </div>
+    </div>
+
+    <h2>二、收藏与备忘 · 保持关注</h2>
+    <p>对于常访问的用户，建议将 <a href="https://tv-zh-igame.com">爱游戏</a> 添加至浏览器书签或收藏夹，以便快速返回。同时，平台会定期更新首页推荐内容与专题摘要，不必每次都从头浏览。你可以重点关注以下变化节奏：</p>
+    <div class="tip-box">
+        <p>🔹 每周更新：热门游戏动态、版本变更简讯</p>
+        <p>🔸 每半月整合：专题推荐与精选社区内容</p>
+        <p>🔹 每月综述：冷门佳作回顾与资料补充</p>
+    </div>
+
+    <h2>三、相关信息 · 辅助理解</h2>
+    <p>在访问 <a href="https://tv-zh-igame.com">爱游戏</a> 时，了解其内容侧重有助于提高效率。平台内容偏向中文游戏社区，涵盖 PC、主机及部分移动端作品。信息以整合转载、用户投稿及编辑撰文为主，建议结合官方原始资料交叉验证。</p>
+
+    <h3>常见疑问摘要</h3>
+    <div class="faq-item">
+        <strong>Q: 如何确认内容是最新版本？</strong>
+        <p>首页及专题页顶部通常标注最后更新时间，部分页面会有修订记录。</p>
+    </div>
+    <div class="faq-item">
+        <strong>Q: 是否需要注册才能浏览全部内容？</strong>
+        <p>大部分内容无需登录即可阅读，部分互动功能或资源下载可能要求注册。</p>
+    </div>
+    <div class="faq-item">
+        <strong>Q: 在哪里可以反馈问题或建议？</strong>
+        <p>网站底部一般设有联系方式或反馈入口，你也可以通过社区发帖提出。</p>
+    </div>
+
+    <h2>四、持续关注 · 更新思路</h2>
+    <p>信息类平台的价值在于持续积累与整理。如果你希望保持对 <a href="https://tv-zh-igame.com">爱游戏</a> 的跟进，可以定期留意首页的“最新收录”与“编辑推荐”区块。由于内容会随时间沉淀，再次访问时不妨重新浏览曾经看过的专题，往往会有补充或修正内容。</p>
+
+    <div class="footer-note">
+        <p>本页为知识库入口式介绍页，仅供辅助理解。实际内容以 <a href="https://tv-zh-igame.com">爱游戏</a> 站内信息为准。</p>
+    </div>
+
+</div>
+</body>
+</html>
